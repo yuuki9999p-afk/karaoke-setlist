@@ -3,17 +3,17 @@
 歌枠・カラオケ配信向けの無料OBS連携ツールです。曲名を入力するだけで配信画面にセトリを表示できます。
 
 > Windows 10 / 11（64bit）向け・インストール不要・アカウント不要
-> ※ 初回公開版はベータです。WindowsおよびOBSの動作確認後にご利用ください。
+> **v1.1 Beta 公開中** — 試験公開版です。重要な配信前には、ご自身のWindows・OBS環境で動作をご確認ください。
 
 ## ダウンロード
 
-[Windows x64 版 — Releases](https://github.com/yuuki9999p-afk/karaoke-setlist/releases)
+### [⬇️ Windows x64 版を無料ダウンロード（v1.1 Beta）](https://github.com/yuuki9999p-afk/karaoke-setlist/releases/download/v1.1-beta/KaraokeSetlist-v1.1-Windows-x64.zip)
 
-公開準備中です。配布ファイルが掲載されたらZIPをダウンロードし、すべて展開してください。
+約12MB・ZIP形式。ダウンロード後、フォルダごと展開してご利用ください。
 
-**配布予定：** `KaraokeSetlist-v1.1-Windows-x64.zip`
+[リリース詳細・更新履歴](https://github.com/yuuki9999p-afk/karaoke-setlist/releases/tag/v1.1-beta)
 
-**SHA-256（予定ファイルの照合用）：**
+**SHA-256（配布ファイルの照合用）：**
 ```
 c034c664683010296b85b2b80989d3a5af73b0a75e8dc88d4a0f4c0a40ae6132
 ```
